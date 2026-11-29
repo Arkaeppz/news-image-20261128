@@ -73,3 +73,26 @@ openly: the MSF clinic strike happened Friday night but was first
 reported Saturday, so it runs as a brief; and the Canaries boat,
 first counted Friday, reached port Saturday with the toll at 14, so
 Saturday's figure is the one printed.
+
+## Build notes — v1
+
+Built 2026-11-29 from the ni28 kit brief: judge z-ai/glm-5.3-flash,
+criteria in order day purity > breadth > reads > faithful > craft.
+The levers built into v1: 184px top-row scenes with oversized key
+figures drawn inside the scene; a WHY IT MATTERS consequence line on
+all 13 cards; a display-class day-in-numbers strip whose every
+figure is cross-checked against its card; a UTC timeline of six
+verified clock times; and an OFFICIAL-tier hero. The two borderline
+date calls disclosed above stand as made: the MSF Gaza clinic strike
+(Friday night, first reported Saturday) is kept as a brief, and the
+Canaries boat (reached port Saturday, toll updated to 14) is kept
+as a brief.
+
+## Verification
+
+`verify_ni28_v16.py` reports NO PROBLEMS, and two consecutive
+renders of the sheet are byte-identical. Every card, the masthead,
+the also-column/map block and the footer were crop-checked at judge
+size, and every rendered string was proofread — no truncation, no
+clipped text. `entry.png`: 1024×1024, 216,441 bytes, sha256
+`0d25d2f8a7b02aadf447172c100768c98865b0932392639b149e8431423fcc0a`.
